@@ -1,0 +1,8 @@
+a=int(input("숫자 1을 입력해 주세요:"))
+b=int(input("숫자 2를 입력해 주세요:"))
+print(a+b)
+print(a-b)
+print(a*b)
+print(a/b)
+print(a//b)
+print(a%b)
